@@ -97,9 +97,6 @@ I am passionate about Embedded Systems, Signal Processing, Artificial Intelligen
 ---
 
 ## Currently Learning
-
-* Advanced Digital Signal Processing
-* STM32 Development
 * Machine Learning Applications
 * Brain-Inspired Control Systems
 * AI for Embedded Systems
